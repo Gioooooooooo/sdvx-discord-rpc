@@ -1,0 +1,8 @@
+﻿{
+    "created":  "2026-11-12T04:48:41.4371075-05:00",
+    "events":  {
+                   "DeviceConnect":  "C:\\WINDOWS\\media\\Windows Hardware Insert.wav",
+                   "DeviceDisconnect":  "C:\\WINDOWS\\media\\Windows Hardware Remove.wav",
+                   "DeviceFail":  "C:\\WINDOWS\\media\\Windows Hardware Fail.wav"
+               }
+}

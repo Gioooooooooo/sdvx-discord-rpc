@@ -1,0 +1,36 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Third-party software (get these from their own sources; see README)
+sdvx_helper/
+sdvx_helper_source/
+sdvx_helper-*.zip
+YuanCon_Firmware/
+
+# Runtime state, logs and per-machine backups
+*.log
+*.lock
+chart.txt
+SDVX_Settings_Backups/
+*_backup.py
+*.pre-*.ps1
+
+# Generated snapshots of the local game settings UI
+settings_snapshot.json
+settings_selected_values.json
+settings_accessibility_tree.txt
+settings_current.png
+saved_bindings_ui_snapshot.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+.DS_Store
+node_modules/
+dist/
+build/

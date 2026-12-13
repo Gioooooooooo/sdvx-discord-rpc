@@ -1,0 +1,33 @@
+YuanCon knob compatibility workaround for official SOUND VOLTEX EXCEED GEAR
+
+Installed: yuancon_knob_bridge.py
+Startup: Windows Startup/YuanCon_SDVX_Knobs.lnk
+Log: YuanCon_Knob_Bridge.log
+
+This works without updating controller firmware or changing YuanCon USB mode.
+Windows treats this controller's knobs as two axes of its mouse interface.
+The bridge observes only YuanCon USB VID_1CCF, PID_101C, MI_03&COL02 via
+Raw Input and converts motion into the *existing* official game key binds:
+
+LEFT knob:  CCW -> A, CW -> S
+RIGHT knob: CCW -> L, CW -> semicolon
+
+It is not a virtual HID gamepad. It makes mouse-mode knobs operate Konasute
+through the game's keyboard laser controls. This is an established technique
+for Konasute; no game files are changed.
+
+When sv6c.exe is not the foreground application, it never sends keys.
+The bridge stops holding the key within ~85-115 milliseconds of a knob stop.
+It continuously runs invisibly and starts again when you log in to Windows.
+
+Ctrl+Alt+F8 = temporarily toggle conversion OFF/ON
+Ctrl+Alt+F9 = shut down the bridge (starts next time you log in)
+
+If the left or right knob direction is backwards, change left_reverse or
+right_reverse in yuancon_knobs.json and restart the bridge.
+
+To see messages manually, use Start_YuanCon_Knob_Bridge.cmd after exiting
+the background instance. If it says "already running", check the log.
+
+No live knob-rotation session test has been completed yet; software
+initialization, device matching, and static mapping passed verification.

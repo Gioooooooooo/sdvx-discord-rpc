@@ -1,0 +1,9 @@
+{
+  "app_id": "1444878192463839412",
+  "helper_ws_url": "ws://127.0.0.1:8767",
+  "poll_seconds": 2,
+  "discord_retry_seconds": 15,
+  "game_process_names": ["sv6c.exe"],
+  "allow_manual_chart_file": true,
+  "auto_start_helper": true
+}

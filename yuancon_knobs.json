@@ -1,0 +1,18 @@
+{
+  "vendor_id": "1CCF",
+  "product_id": "101C",
+  "mouse_interface": "MI_03&COL02",
+  "game_exe": "sv6c.exe",
+  "left_ccw_scan": "1E",
+  "left_cw_scan": "1F",
+  "right_ccw_scan": "26",
+  "right_cw_scan": "27",
+  "left_reverse": false,
+  "right_reverse": false,
+  "minimum_delta": 1,
+  "hold_ms": 85,
+  "hold_ms_per_tick": 2,
+  "max_hold_ms": 115,
+  "focus_only": true,
+  "log_raw_mouse_motion": false
+}
